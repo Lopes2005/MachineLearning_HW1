@@ -1,9 +1,8 @@
 # Breast Cancer Classification with Decision Trees
 
-This Machine Learning coursework at Instituto Superior Técnico explores
-decision-tree classification on the included breast cancer dataset. The
-notebook ranks input features with an ANOVA F-test, compares decision trees
-on a stratified split, and uses TreeSHAP to explain model predictions.
+This notebook uses decision trees to classify cases in a breast cancer dataset.
+It ranks features with an ANOVA F-test, compares trees on a stratified split,
+and uses TreeSHAP to explain predictions.
 
 ## Run the notebook
 
@@ -21,9 +20,9 @@ directory.
 
 ## Evaluation scope
 
-The exercise filters features before splitting the data and chooses a tree
-using test-set accuracy. The resulting scores describe the coursework
-experiment. An independent estimate would require feature selection and model
-selection inside the training folds and a final untouched test set.
+The analysis filters features before splitting the data and chooses a tree
+using test-set accuracy. The resulting scores describe this particular split.
+An independent estimate would require feature and model selection inside the
+training folds and a final untouched test set.
 
 The repository retains the original group's attribution and Git history.
